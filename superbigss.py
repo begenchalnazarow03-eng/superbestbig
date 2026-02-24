@@ -6,7 +6,7 @@ import logging
 import re
 
 # Botuň sazlamalary
-BOT_TOKEN ='8315125784:AAGQauvjabJCQqs3jgXxtTG-thjNOsqzU64'
+BOT_TOKEN ='8315125784:AAHajPcJE0eeVApi--LtYbhgYO4A29rBsHw'
 INITIAL_ADMIN_IDS =[6934292008]
 
 bot = telebot.TeleBot(BOT_TOKEN)
